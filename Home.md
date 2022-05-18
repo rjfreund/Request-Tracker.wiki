@@ -12,3 +12,9 @@ goals:
 
 - use storybook js for creating and testing individual components to allow non-programmers to interact with code
 - find a way to drag and drop storybook js components onto screen
+
+2022-05-18
+
+- install nodejs ✓
+- use create react app
+- look for good react ui component inspiration
