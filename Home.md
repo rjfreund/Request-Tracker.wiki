@@ -36,3 +36,4 @@ goals:
 - need to have a debugging tool or logging tool somewhere to indicate when bugs or errors occur
 - would like to be able to make goal boards or idea or dream board so that people can practice making their ideas a concrete reality to help improve attitude and confidence through practice. Setting small and attainable goals that you can reach successfully frequently will help improve motivation and morale -- compare to avalanche rescue dogs or rubble rescue dogs
 - allow users to create their own databases and spreadsheets via nosql or json friendly flexible technology
+- have a user controlled music playlist
