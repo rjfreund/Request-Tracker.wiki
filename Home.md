@@ -8,6 +8,7 @@ Have a way to upload pictures safely?
 
 goals:
 - make 9 by 9 grid of cards, and allow each card to be edited and saved
+-- 2022-05-20: make three html rows with three html columns in each row
 - allow new cards to be added vertically and horizontally
 
 - use storybook js for creating and testing individual components to allow non-programmers to interact with code
@@ -19,7 +20,7 @@ goals:
 
 2022-05-19
 
-- clone empty repository onto local computer
+- clone empty repository onto local computer 2022-05-20: ✓
 - use create react app
 - look for good react ui component inspiration
 - install some sort of bootstrap compatible react component library
