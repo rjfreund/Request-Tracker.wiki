@@ -21,8 +21,8 @@ goals:
 2022-05-19
 
 - clone empty repository onto local computer 2022-05-20: ✓
-- use create react app
-- look for good react ui component inspiration
+- use create react app 2022-05-21: ✓
+- look for good react ui component inspiration = mui 2022-05-21: ✓
 - install some sort of bootstrap compatible react component library
 - also check mui for really nice bootstrap templates for admin style web pages and settings pages -- the graphics look reality nice and I like them. I'm hoping to learn the styling and apply something like it to my own website
 
