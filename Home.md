@@ -8,6 +8,7 @@ Have a way to upload pictures safely?
 
 goals:
 - make 9 by 9 grid of cards, and allow each card to be edited and saved
+-- 2022-05-23: make single card ✓
 -- 2022-05-20: make three html rows with three html columns in each row
 - allow new cards to be added vertically and horizontally
 
