@@ -25,6 +25,7 @@ goals:
 - use create react app 2022-05-21: ✓
 - look for good react ui component inspiration = mui 2022-05-21: ✓
 - install some sort of bootstrap compatible react component library = 2022-05-23: ✓ installed https://react-bootstrap.github.io/getting-started/introduction
+-- can remove react bootstrap as bootstrap 5 no longer depends on jQuery, can use vanilla bootstrap
 - installed video studio code ide = 2022-05-23: ✓
 - also check mui for really nice bootstrap templates for admin style web pages and settings pages -- the graphics look reality nice and I like them. I'm hoping to learn the styling and apply something like it to my own website
 
